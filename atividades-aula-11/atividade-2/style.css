@@ -1,0 +1,105 @@
+@import url("styles/header.css");
+@import url('https://fonts.googleapis.com/css2?family=Asap:ital,wght@0,100..900;1,100..900&display=swap');
+
+:root{
+    --font-courier: 'Courier New', Courier, monospace;
+    --font-asap: "Asap", sans-serif;
+    --color-teal: rgb(16, 103, 114);
+    --color-aqua: rgb(146, 236, 248);
+    --color-font-white: rgb(252, 251, 247);
+    --color-link-yellow: rgb(253, 237, 9);
+}
+
+
+.corpo{
+    padding: 1rem;
+    background-color: var(--color-aqua);
+    font-family: var(--font-courier);
+}
+
+.cabecalho{
+    background-color: rgb(16, 103, 114);
+    border-radius: 100px;
+    text-align: center;
+    color: rgb(252, 251, 247);
+    padding: 1rem;
+}
+
+.cabecalho-lista{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 1em;
+    font-size: 20px;
+    gap: 1em;
+}
+
+/* .cabecalho-link{
+    text-decoration: none;
+    color: rgb(252, 251, 247);
+} */
+
+.sessao{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 1em;
+    font-size: 20px;
+    gap: 1em;
+}
+
+.article-div{
+    background-color: rgb(16, 103, 114);
+    text-align: center;
+    border: 1px solid rgb(146, 236, 248);
+    border-radius: 10px;
+    padding: 1em;
+    margin: auto;
+    width: 90%;
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+    transition: background 1s;
+}
+
+.article-div:hover, .article-div:focus{
+    background-color: rgb(23, 157, 175);
+}
+
+.article-text{
+    text-align: center;
+    justify-content: center;
+    width: 100%;
+    color: rgb(252, 251, 247);
+}
+
+.article-title{
+    color: rgb(252, 251, 247);
+}
+
+.lista{
+    align-items: center;
+    color: rgb(252, 251, 247);
+}
+
+.lista-itens{
+    display: flex;
+    align-items: center;
+    width: 100%;
+    justify-content: center;
+    gap: 1rem;
+    color: rgb(252, 251, 247);
+    font-size: 300;
+}
+
+.rodape{
+    background-color: rgb(16, 103, 114);
+    border-radius: 30px;
+    text-align: center;
+    color: rgb(252, 251, 247);
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+    padding: 1rem;
+    font-size: large;
+}

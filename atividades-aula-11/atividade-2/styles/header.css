@@ -1,0 +1,24 @@
+.cabecalho{
+    font-family: var(--font-asap);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.cabecalho-titulo-nome{
+    font-size: 40px;
+    color: var(--color-font-white);
+}
+
+.cabecalho-lista{
+    display: flex;
+    list-style: none;
+    gap: 1rem;
+    justify-content: center; /*serve para alinhar e distribuir os elementos filhos (itens) ao longo do eixo principal*/
+    text-align: center; /*para alinhar os elementos filhos de um conteiner (em layouts como Flexbox ou Grid) ao longo do eixo transversal*/
+}
+
+.cabecalho-link{
+    color: var(--color-link-yellow);
+    text-decoration: none;
+}
