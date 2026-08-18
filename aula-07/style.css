@@ -87,6 +87,12 @@
     border-radius: 5px;
     display: flex;
     justify-content: center;
+    transition: background 1s;
+}
+
+.anuncios:hover, .anuncios:focus{
+    background-color: #FFF9AF; /*hover muda quando passa o mouse*/
+    border: 1px double #B4E1EB;
 }
 
 .imagem{

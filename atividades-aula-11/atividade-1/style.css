@@ -1,0 +1,63 @@
+*{
+    margin: 0;
+    padding: 0;
+    font-family: monospace;
+}
+
+.corpo{
+    padding: 1rem;
+    background-color: rgb(228, 197, 243);
+}
+
+.cabecalho{
+    background-color: rgb(199, 124, 236);
+    border-radius: 50px;
+    text-align: center;
+    color: rgb(6, 72, 83);
+    padding: 1rem;
+}
+
+.sessao{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 1em;
+    font-size: 20px;
+    gap: 1em;
+}
+
+.article-div{
+    background-color: rgb(199, 124, 236);
+    text-align: center;
+    border: 1px solid rgb(216, 172, 238);
+    border-radius: 5px;
+    padding: 1em;
+    margin: 1em;
+    width: 80%;
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+}
+
+.article-text{
+    text-align: center;
+    justify-content: center;
+    width: 100%;
+}
+
+.article-title{
+    color: rgb(6, 72, 83);
+}
+
+.lista{
+    align-items: center;
+    color: rgb(6, 72, 83);
+}
+
+.lista-itens{
+    display: flex;
+    align-items: center;
+    width: 100%;
+    justify-content: center;
+    gap: 1rem;
+}
